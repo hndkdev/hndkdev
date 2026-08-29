@@ -1,5 +1,5 @@
 # 💫 About Me:
-# Hi, I'm Dika 👋<br><br>🎓 Informatics Engineering Student | 💻 Developer | 🎮 Game Developer<br><br>I'm an Informatics Engineering student passionate about building applications, developing games, and exploring AI & machine learning.<br><br>🔹 Web Development<br>🔹 Python & REST API<br>🔹 Machine Learning & NLP<br>🔹 Game Development<br>🔹 Database<br><br>Currently learning, building, and sharing my projects here on GitHub 🚀
+# Hi, I'm Handika 👋<br><br>🎓 Informatics Engineering Student | 💻 Developer | 🎮 Game Developer<br><br>I'm an Informatics Engineering student passionate about building applications, developing games, and exploring AI & machine learning.<br><br>🔹 Web Development<br>🔹 Python & REST API<br>🔹 Machine Learning & NLP<br>🔹 Game Development<br>🔹 Database<br><br>Currently learning, building, and sharing my projects here on GitHub 🚀
 
 
 ## 🌐 Socials:
